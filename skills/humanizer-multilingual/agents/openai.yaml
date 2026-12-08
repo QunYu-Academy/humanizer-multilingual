@@ -1,0 +1,4 @@
+interface:
+  display_name: "多语种外贸文案润色"
+  short_description: "20 种语言的外贸博客和网页去 AI 味，保留参数、认证和关键词"
+  default_prompt: "用 $humanizer-multilingual 润色这段外贸网页文案，保留所有参数、认证和关键词，缺的事实列在待确认里。"

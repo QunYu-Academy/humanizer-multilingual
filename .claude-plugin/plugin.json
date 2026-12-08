@@ -1,0 +1,23 @@
+{
+  "name": "humanizer-multilingual",
+  "description": "Polish AI-written or machine-translated export (B2B foreign-trade) blog posts and web pages in 20 languages so they read like a native industry writer wrote them, without changing facts, specs, or SEO targets.",
+  "version": "1.0.0",
+  "author": {
+    "name": "QunYu Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://qunyuai.com/skills/humanizer-multilingual",
+  "repository": "https://github.com/QunYu-Academy/humanizer-multilingual",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "multilingual",
+    "localization",
+    "b2b",
+    "export",
+    "seo"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

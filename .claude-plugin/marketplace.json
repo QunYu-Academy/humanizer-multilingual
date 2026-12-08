@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizer-multilingual",
+  "owner": {
+    "name": "QunYu Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "description": "Install Humanizer Multilingual as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "humanizer-multilingual",
+      "source": "./",
+      "description": "Polish AI-written or machine-translated export (B2B foreign-trade) blog posts and web pages in 20 languages so they read like a native industry writer wrote them, without changing facts, specs, or SEO targets.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "multilingual", "localization", "b2b", "export", "seo"]
+    }
+  ]
+}
